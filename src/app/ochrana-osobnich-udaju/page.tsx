@@ -31,7 +31,23 @@ export default function PrivacyPage() {
           Údaje z poptávkového formuláře a objednávky věnců: jméno, e-mail,
           telefon, zpráva, případně detaily svatby nebo doručení. Dále běžné
           technické údaje o návštěvě webu (IP, cookies v rozsahu nutném pro běh
-          webu).
+          webu) a — pouze s vaším souhlasem — analytické údaje o návštěvnosti
+          (viz Cookies a měření návštěvnosti).
+        </p>
+      </LegalSection>
+      <LegalSection title="Cookies a měření návštěvnosti" id="cookies">
+        <p>
+          Nezbytné cookies a úložiště prohlížeče používáme pro běh webu (např.
+          košík a zapamatování vaší volby cookies). K tomu nepotřebujeme souhlas.
+        </p>
+        <p>
+          Pouze pokud v liště kliknete na „Přijmout“, použijeme službu Google
+          Analytics 4 (Google Ireland Limited) k anonymnímu měření návštěvnosti —
+          které stránky se čtou, odkud návštěvníci přicházejí a z jakého zařízení.
+          Ukládají se cookies <code>_ga</code> a <code>_ga_*</code> (platnost až
+          2 roky), IP adresa se neukládá. Reklamní funkce nepoužíváme. Právním
+          základem je váš souhlas, který můžete kdykoli odvolat přes odkaz
+          „Nastavení cookies“ v patičce webu.
         </p>
       </LegalSection>
       <LegalSection title="3. Účel a právní základ">

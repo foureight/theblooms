@@ -18,6 +18,7 @@ zerops:
         NEXT_PUBLIC_SITE_URL: https://theblooms.cz
         NEXT_PUBLIC_TYPEKIT_ID: zwe5oqo
         NEXT_PUBLIC_PACKETA_API_KEY: API9381a55c7f9690b3
+        NEXT_PUBLIC_GA_ID: G-JDTY6PPJMR
       buildCommands:
         - npm ci
         - npm run build
@@ -43,6 +44,7 @@ zerops:
         NEXT_PUBLIC_SITE_URL: https://theblooms.cz
         NEXT_PUBLIC_TYPEKIT_ID: zwe5oqo
         NEXT_PUBLIC_PACKETA_API_KEY: API9381a55c7f9690b3
+        NEXT_PUBLIC_GA_ID: G-JDTY6PPJMR
         UPLOADS_DIR: /srv/uploads
         PACKETA_SENDER_ID: "578009"
         PACKETA_ESHOP: theblooms

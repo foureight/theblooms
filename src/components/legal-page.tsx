@@ -79,12 +79,14 @@ export function LegalPage({
 export function LegalSection({
   title,
   children,
+  id,
 }: {
   title: string;
   children: ReactNode;
+  id?: string;
 }) {
   return (
-    <section>
+    <section id={id} className="scroll-mt-28">
       <h2 className="font-display text-2xl text-moss-deep sm:text-3xl">
         {title}
       </h2>
