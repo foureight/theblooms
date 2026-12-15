@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Encode_Sans_Expanded } from "next/font/google";
+import { CookieConsent } from "@/components/cookie-consent";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { CartProvider } from "@/lib/cart";
@@ -101,6 +102,7 @@ export default function RootLayout({
           </main>
           <SiteFooter />
         </CartProvider>
+        <CookieConsent />
       </body>
     </html>
   );

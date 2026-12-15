@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BloomLogo } from "@/components/bloom-logo";
+import { CookieSettingsLink } from "@/components/cookie-consent";
 import { footerExtraNav, legalNav, nav } from "@/data/site";
 import type { SiteContact } from "@/lib/cms/content";
 import { fixCzechOrphans } from "@/lib/typography";
@@ -77,6 +78,9 @@ export function SiteFooterView({ contact }: { contact: SiteContact }) {
                   </Link>
                 </li>
               ))}
+              <li>
+                <CookieSettingsLink className="text-left text-sm text-white/90 transition-colors hover:text-bloom-light" />
+              </li>
             </ul>
           </div>
           <div>
